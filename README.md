@@ -2,7 +2,7 @@
 
 Módulo backend que usa un modelo de IA para detectar comportamientos anómalos en *access logs* y, a través de un flujo de dos agentes, sugerir una acción (permitir, alertar o bloquear).
 
-Desarrollado como solución al desafío técnico de Mercado Libre para el equipo de Desarrollo y Seguridad.
+Desarrollado como solución al desafío técnico de Mercado Libre.
 
 ---
 
