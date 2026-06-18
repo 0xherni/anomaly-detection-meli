@@ -1,0 +1,10 @@
+services:
+  anomaly-api:
+    build: .
+    container_name: anomaly-detection-meli
+    ports:
+      - "8000:8000"
+    # Persiste el modelo entrenado entre reinicios del contenedor
+    volumes:
+      - ./model:/app/model
+    restart: unless-stopped
